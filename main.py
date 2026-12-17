@@ -7,7 +7,8 @@ Original file is located at
     https://colab.research.google.com/drive/1tNJoqkRgqCcM2uLpQBAGX5SS3M5IfKTe
 """
 
-# -*- coding: utf-8 -*-
+from __future__ import annotations
+
 """
 BUSCA ATIVA INTELIGENTE — MULTIINDICADOR (C2, C3, C4, C5, C6, C7)
 Versão revisada: sem dependência de Colab, sem vazamento no ML e com
@@ -17,8 +18,6 @@ Uso:
     python busca_ativa.py caminho/esus.csv
     (ou) main("esus.csv")
 """
-
-from __future__ import annotations
 
 import csv
 import io
