@@ -50,6 +50,7 @@ except Exception:
 INDICADORES = {
    "C2": {
         "nome": "Desenvolvimento Infantil",
+        # >>> CORRIGIDO: 6 boas práticas (era 5) <<<
         "num_boas_praticas": 6,
         "padroes_decisivos": ["penta", "pentavalente", "polio", "poliomielite",
                               "pneumo", "pneumocócica", "puericultura", "30 dias",
